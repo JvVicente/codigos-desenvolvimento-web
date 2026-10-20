@@ -1,15 +1,24 @@
-# Códigos Desenvolvimento WEB
+# Códigos — Desenvolvimento Web
 
-## 📌 Sobre este repositório
+Repositório com os códigos feitos nas aulas de **Desenvolvimento Web** (PUC Paraná, 2026).
 
-Este repositório foi criado para salvar e documentar todos os códigos criado na aula de Desenvolvimento WEB.
+## 📁 Conteúdo
 
-## 📁 Conteúdo do repositório
+| Pasta | Descrição |
+|---|---|
+| `TDE 1` | Trabalho que retoma o que foi aprendido em Experiência Criativa, usando apenas HTML |
+| `Curriculo` | Currículo em HTML, feito para fixar o conteúdo da aula |
+| `Curriculo Formatado CSS` | O mesmo currículo, agora estilizado com CSS |
+| `Curriculo Tailwind` | O mesmo currículo, com a mesma estilização, mas usando o framework Tailwind CSS |
 
-TDE 1 - Objetivo de relembrar alguns o que foi aprendido em Experiência Criativa utilizando apenas HTML.
+## 🧰 Tecnologias
 
-Currículo - Exemplo criado para fixar conteúdo aprendido em aula.
+HTML, CSS e Tailwind CSS.
 
-Currículo Formatado CSS - Adicionado um estilização em CSS no currílo feito anteriormente.
+## ▶️ Como visualizar
 
-Currículo Tailwind - Foi utilizado a mesma estilização do CSS mas utilizando o framework Tailwind CSS.
+Abra o arquivo `index.html` (ou o HTML principal) de cada pasta no navegador.
+
+## 👤 Autor
+
+João Vitor Vicente
